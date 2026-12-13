@@ -1,5 +1,5 @@
-FROM hetsh/alpine:20260805-14
-ARG LAST_UPGRADE="2026-11-29T09:20:37+01:00"
+FROM hetsh/alpine:20261128-1
+ARG LAST_UPGRADE="2026-12-13T14:49:22+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		bitcoin=30.2-r3 && \
