@@ -1,8 +1,8 @@
-FROM hetsh/alpine:20261128-1
-ARG LAST_UPGRADE="2026-12-13T14:49:22+01:00"
+FROM hetsh/alpine:20261128-2
+ARG LAST_UPGRADE="2026-12-20T13:23:31+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
-		bitcoin=30.2-r3 && \
+		bitcoin=30.5-r0 && \
 	rm /etc/bitcoin.conf
 
 # App user
